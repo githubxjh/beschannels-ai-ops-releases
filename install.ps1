@@ -10,12 +10,12 @@ param(
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$Version = '0.1.0-candidate.42'
+$Version = '0.1.0-candidate.43'
 $Channel = 'pilot'
-$ArchiveUrl = 'https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.42/releases/0.1.0-candidate.42/beschannels-ai-ops-0.1.0-candidate.42-windows-x64.zip'
-$ArchiveSha256 = '0858792A6B50F1AE917DDB2568997A7884B77D44BE82D9F4E2F824BCB64CDF0C'
-$ManifestUrl = 'https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.42/releases/0.1.0-candidate.42/manifest.json'
-$ManifestSha256 = '1FB02723C161D4F3AD0359FCC29A28AC9DF9C36E5B9D3A56555E548A8D03E222'
+$ArchiveUrl = 'https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.43/releases/0.1.0-candidate.43/beschannels-ai-ops-0.1.0-candidate.43-windows-x64.zip'
+$ArchiveSha256 = 'DE1CC84DA8C8312F372DD3821EC184B412BC55A49A38F77466C4AADF68581FDF'
+$ManifestUrl = 'https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.43/releases/0.1.0-candidate.43/manifest.json'
+$ManifestSha256 = '4C68AF379CAFACAC09FA493FBAB7347038200FD9563DCDD7CDF97FE474A949C4'
 $SignedChannelBase = $ManifestUrl.Substring(0, $ManifestUrl.IndexOf('/releases/')) + '/channels'
 $InstallRoot = if ($env:BESCHANNELS_AI_HOME) {
     [IO.Path]::GetFullPath($env:BESCHANNELS_AI_HOME)

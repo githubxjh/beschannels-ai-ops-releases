@@ -1,4 +1,4 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
     # Another agent's skill folder to fill as well, for an agent whose folder does not exist yet.
     # It is remembered, so every later update keeps it current. Same as BESCHANNELS_AI_EXTRA_SKILL_ROOTS (';' separated).
@@ -10,12 +10,12 @@ param(
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$Version = '0.1.0-candidate.42'
+$Version = '0.1.0-candidate.43'
 $Channel = 'pilot'
-$ArchiveUrl = 'https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.42/beschannels-ai-ops-0.1.0-candidate.42-windows-x64.zip'
-$ArchiveSha256 = '0858792A6B50F1AE917DDB2568997A7884B77D44BE82D9F4E2F824BCB64CDF0C'
-$ManifestUrl = 'https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.42/manifest.json'
-$ManifestSha256 = 'A00154302638AA62A4E24878CE5F72C82FAA8C53C2718686DDCCCB0C7CC16792'
+$ArchiveUrl = 'https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.43/beschannels-ai-ops-0.1.0-candidate.43-windows-x64.zip'
+$ArchiveSha256 = 'DE1CC84DA8C8312F372DD3821EC184B412BC55A49A38F77466C4AADF68581FDF'
+$ManifestUrl = 'https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.43/manifest.json'
+$ManifestSha256 = '1E0F116D8226DAEF9398AB2D2E99EFA074E104B4D5C94A7BB90188FF74E7C433'
 $SignedChannelBase = $ManifestUrl.Substring(0, $ManifestUrl.IndexOf('/releases/')) + '/channels'
 $InstallRoot = if ($env:BESCHANNELS_AI_HOME) {
     [IO.Path]::GetFullPath($env:BESCHANNELS_AI_HOME)

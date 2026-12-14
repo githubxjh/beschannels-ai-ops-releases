@@ -1,12 +1,12 @@
 #!/bin/sh
 set -u
 
-version='0.1.0-candidate.43'
+version='0.1.0-candidate.44'
 channel='pilot'
-archive_url='https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.43/macos-arm64/beschannels-ai-ops-0.1.0-candidate.43-macos-arm64.zip'
-archive_sha256='90FB719A47357200E22A9B6A80A966125ED01F3E9D7F102617CB944B94B8B4A9'
-manifest_url='https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.43/macos-arm64/manifest.json'
-manifest_sha256='8242B0A0991336644DA20608D7B13952C07D840211AEA735B9C2BF38F7910611'
+archive_url='https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.44/macos-arm64/beschannels-ai-ops-0.1.0-candidate.44-macos-arm64.zip'
+archive_sha256='E519E14638D90A0D8412459DD099613EA853F37A69DE6656003519BDC14C2A30'
+manifest_url='https://githubxjh.github.io/beschannels-ai-ops-releases/releases/0.1.0-candidate.44/macos-arm64/manifest.json'
+manifest_sha256='D39E8A17620B9679B94165454DEAA00F50CFDB732410C23867A6425CA086BCCB'
 case "$manifest_url" in
   */releases/*) signed_channel_base="${manifest_url%%/releases/*}/channels" ;;
   *)

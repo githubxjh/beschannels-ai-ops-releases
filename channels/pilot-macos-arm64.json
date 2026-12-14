@@ -1,17 +1,17 @@
 {
   "channel": "pilot",
   "manifest": {
-    "archive_sha256": "90FB719A47357200E22A9B6A80A966125ED01F3E9D7F102617CB944B94B8B4A9",
-    "archive_url": "https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.43/releases/0.1.0-candidate.43/macos-arm64/beschannels-ai-ops-0.1.0-candidate.43-macos-arm64.zip",
+    "archive_sha256": "E519E14638D90A0D8412459DD099613EA853F37A69DE6656003519BDC14C2A30",
+    "archive_url": "https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.44/releases/0.1.0-candidate.44/macos-arm64/beschannels-ai-ops-0.1.0-candidate.44-macos-arm64.zip",
     "components": [
       {
-        "content_sha256": "80DBC328288A52F9630178DEEC963DFADE7EAC5FEC22BF46A4D4FA9622943D81",
+        "content_sha256": "5F8CE0577726A367CBDFCD76D2F94625FC8CE8E1166AA004B0C18CD30ED0FC46",
         "lifecycle_status": "candidate_not_released",
         "path": "skills/beschannels-ai-ops",
         "runtime_compatibility": ">=0.1.0,<0.2.0",
         "schema_version": 1,
         "skill_id": "beschannels-ai-ops",
-        "version": "0.1.0-candidate.43"
+        "version": "0.1.0-candidate.44"
       },
       {
         "content_sha256": "000385F563A6FAE22E6865C83D5A38D0C11859C4A2ADBEB1F72296CE5D5038F2",
@@ -26,18 +26,18 @@
     "files": [
       {
         "path": "bin/beschannels-ai",
-        "sha256": "27CBF6681D6961D04F3F09A1761016F40EB3E66A8097A407513DB277E95CF4BB",
-        "size": 14235616
+        "sha256": "EC307C9CC7AC9A6DC4E59D7C20201D5A13DC3352A8188F32007F30D4D1497803",
+        "size": 14236160
       },
       {
         "path": "components.json",
-        "sha256": "1D377517882EF690AA8B320D57C88E6405D83E620E1BA47F3EEC3E44E60EBA37",
+        "sha256": "E7DDB7433C4E036B14940C066E49572DD5A55E36F3CD0D6353473C84FD5B88F0",
         "size": 793
       },
       {
         "path": "skills/beschannels-ai-ops/SKILL.md",
-        "sha256": "AD9E1C00429B575B39E7C8FA95B825EFE284579E692FB9DC240D64861F6435C5",
-        "size": 26002
+        "sha256": "45930A093A5E9B01D039788DC5A1B1135454ADE018D5BDCDE2DEE134F0B12158",
+        "size": 26285
       },
       {
         "path": "skills/beschannels-ai-ops/agents/openai.yaml",
@@ -46,7 +46,7 @@
       },
       {
         "path": "skills/beschannels-ai-ops/manifest.json",
-        "sha256": "98796AF71E04937EE58820986F16AA81CB23AD7DF1F95FB75F4DA440A2FDDD38",
+        "sha256": "C5C3260ACFD07D108DB9117871317563900A99902202D1F363597BA08B14DC49",
         "size": 190
       },
       {
@@ -116,8 +116,8 @@
       },
       {
         "path": "skills/beschannels-ai-ops/references/browser-dom-facts.md",
-        "sha256": "D27E1912EEB5BA7ADEE407D28375C51AE2834C140E25B240C7D0D824AB94447B",
-        "size": 13501
+        "sha256": "207575F1E72FA41EC461CED5528BFDC6823C05BAB42FAD3E5E7D1ED1FED45DBC",
+        "size": 55031
       },
       {
         "path": "skills/beschannels-ai-ops/references/browser-frames.md",
@@ -126,8 +126,8 @@
       },
       {
         "path": "skills/beschannels-ai-ops/references/capability-routing.md",
-        "sha256": "A10838660C7B081894A8AE799BF5E023AF52428F2E3CDE572E816AD066400AA9",
-        "size": 11992
+        "sha256": "8E4A9DC134CD55A733F1D67EB05531D0C551C2A4A3613CC2FD68DED97BB5BC05",
+        "size": 12323
       },
       {
         "path": "skills/beschannels-ai-ops/references/customer-memory.md",
@@ -156,13 +156,13 @@
       },
       {
         "path": "skills/beschannels-ai-ops/references/field-create.md",
-        "sha256": "D1FA3A486F4D94B7FBCAB30649CDA961BE1A59E9081D82AC395CD31D83C4037C",
-        "size": 18668
+        "sha256": "8288C2D9A94578486ACA9362394F601749B7089FB336F251B4706A80298A8DDD",
+        "size": 21143
       },
       {
         "path": "skills/beschannels-ai-ops/references/form-build.md",
-        "sha256": "FB55C73BC5467E1B87E2E4161EB7BBD2DE331C4A5A6D638961AFF4D5183B3B2C",
-        "size": 27045
+        "sha256": "978A5F9B7DEB4D131321DB0A16DC32CE83099189D678283D1FA87071F38B400D",
+        "size": 28999
       },
       {
         "path": "skills/beschannels-ai-ops/references/form-taxonomy.md",
@@ -203,6 +203,11 @@
         "path": "skills/beschannels-ai-ops/references/runtime-contract.md",
         "sha256": "371517EE474C13BED036D38BE516F4B100A1809F820F275805E625A61CF2DA41",
         "size": 14157
+      },
+      {
+        "path": "skills/beschannels-ai-ops/references/tag-create.md",
+        "sha256": "D739D804702C1D1F967A8BCD41807D6CC95F4C816711D40EC869FEB8079567C6",
+        "size": 4748
       },
       {
         "path": "skills/beschannels-ai-ops/references/tag-rule-creation.md",
@@ -302,10 +307,10 @@
     ],
     "platform": "macos-arm64",
     "product": "BesChannels AI Ops",
-    "published_at": "2026-12-04T08:21:26.514635Z",
+    "published_at": "2026-12-14T04:02:15.035596Z",
     "schema_version": 1,
-    "version": "0.1.0-candidate.43"
+    "version": "0.1.0-candidate.44"
   },
   "schema_version": 1,
-  "signature": "7a1Epi0yjrHhZ8RJEXJ95qd9DuWQ9E5dk83DnkO42vZ/HxGR2OVK3w3ULowl/HAES2UkOvZLZxvG2XsT19toCQ=="
+  "signature": "Vl4W9J26WZflaxIpOZQlA2wEB+ddydEf/2KzjCEvhls0l7Ni+oQN3SsQLx1DL8sSMxZzeB3+jgCFKj+ttyvNCg=="
 }

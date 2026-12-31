@@ -1,17 +1,17 @@
 {
   "channel": "pilot",
   "manifest": {
-    "archive_sha256": "9A5D1059A79DBA6A4EFAF6A1C49015FE42E4404E6D8BEA65A1ECC2AD40A19B36",
-    "archive_url": "https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.46/releases/0.1.0-candidate.46/beschannels-ai-ops-0.1.0-candidate.46-windows-x64.zip",
+    "archive_sha256": "14B34EA63FA7ACF1BB2D67DB6D8DA935EF7795FE7568EC95A5630F256F3BC9F0",
+    "archive_url": "https://raw.githubusercontent.com/githubxjh/beschannels-ai-ops-releases/v0.1.0-candidate.47/releases/0.1.0-candidate.47/beschannels-ai-ops-0.1.0-candidate.47-windows-x64.zip",
     "components": [
       {
-        "content_sha256": "D1F7BCA0C7DD0847EB971D3B27D6AFD83FD3ED516D829D9EA2BE4C16BCE8C228",
+        "content_sha256": "5BEF77D77E873E2D6F80BF965CAA45A51A1D97C47330E09168B8C5D3EE5B1070",
         "lifecycle_status": "candidate_not_released",
         "path": "skills/beschannels-ai-ops",
         "runtime_compatibility": ">=0.1.0,<0.2.0",
         "schema_version": 1,
         "skill_id": "beschannels-ai-ops",
-        "version": "0.1.0-candidate.46"
+        "version": "0.1.0-candidate.47"
       },
       {
         "content_sha256": "000385F563A6FAE22E6865C83D5A38D0C11859C4A2ADBEB1F72296CE5D5038F2",
@@ -26,18 +26,18 @@
     "files": [
       {
         "path": "bin/beschannels-ai.exe",
-        "sha256": "0CA9F34AAA4807D59F31B6163A55FEFAB57D6E35913E9182C533877DB6DA30F3",
-        "size": 14604818
+        "sha256": "5AD8637CAADA794199BD81D43D9F28627D2D21FAE8380B16C07AB26E9350AAED",
+        "size": 14605514
       },
       {
         "path": "components.json",
-        "sha256": "4D2912A17B56696BC07A5602458E927D07C9EFD8BF2C4843E41F5A52B2177FB7",
+        "sha256": "2E8E107D73A8BFEE8CC2CD47377CA77C0827E2A4E9B0293085C945DE31D0E12B",
         "size": 817
       },
       {
         "path": "skills/beschannels-ai-ops/SKILL.md",
-        "sha256": "DCDD6D8A47D1D5C08A4EA460A7688E3929006B0A4B1125B98863CECD125817AA",
-        "size": 28516
+        "sha256": "C2157BB4A8C7DD19EB540ACEB8FBFDFC1F9FE10ACD78C27F616C8CCDD225912B",
+        "size": 28790
       },
       {
         "path": "skills/beschannels-ai-ops/agents/openai.yaml",
@@ -46,7 +46,7 @@
       },
       {
         "path": "skills/beschannels-ai-ops/manifest.json",
-        "sha256": "DF309C74BF0FB939F90E0CE600CDFF7E924B3908198407B0F77183D6BF637089",
+        "sha256": "2EB89515EF9BFA560F170B82FF9F3E7DF52B514AD441F609B8408DD247743066",
         "size": 197
       },
       {
@@ -60,7 +60,7 @@
         "size": 43909
       },
       {
-        "path": "skills/beschannels-ai-ops/references/activity-meeting/SKILL.md",
+        "path": "skills/beschannels-ai-ops/references/activity-meeting/OVERVIEW.md",
         "sha256": "05CAB369D481464E62E44ACF4DF9DAA0254F9BDAFEC35187CBDA841C11890A9E",
         "size": 8816
       },
@@ -126,8 +126,8 @@
       },
       {
         "path": "skills/beschannels-ai-ops/references/capability-routing.md",
-        "sha256": "94FF69D2DDEB59250B9FD86FDCEBC8D719FEEBDC4BDD74F4AC472809F580B71F",
-        "size": 14022
+        "sha256": "F344BFF6B6318D280A349BE48FECB18FE72A0E96F884DCBD1A4ED858ED7BCB57",
+        "size": 14383
       },
       {
         "path": "skills/beschannels-ai-ops/references/customer-memory.md",
@@ -181,7 +181,7 @@
       },
       {
         "path": "skills/beschannels-ai-ops/references/jing/catalog.json",
-        "sha256": "067472B74AAB9909E62EA91FFE65B36840F1468DE00056B954B5491FA0C1FF7A",
+        "sha256": "44271D7D36434FC274E03218F1EB35CF5CFDC4A03D36FA74619B03D1512DA1F1",
         "size": 2654
       },
       {
@@ -206,8 +206,8 @@
       },
       {
         "path": "skills/beschannels-ai-ops/references/migration-reconcile.md",
-        "sha256": "D5743D6F20431AC43DAB214C459AE33F86506BEC32012159AE1883CFEA3B62B0",
-        "size": 4409
+        "sha256": "188C89EE592BBA88E7761D36A40873E9F1D0EE1126296F9D3335842781298EDB",
+        "size": 7811
       },
       {
         "path": "skills/beschannels-ai-ops/references/migration-tables.md",
@@ -276,13 +276,13 @@
       },
       {
         "path": "skills/beschannels-ai-ops/scripts/reconcile/reconcile.py",
-        "sha256": "E22670D4A737DF8FB07FEC4FF7DDE70B3FAE95103917AC80727299677A41323F",
-        "size": 41100
+        "sha256": "64D5B6CDF6C4FE911A9908F396B1114AA9D435580E684C1BE15DFC912D1EA6F3",
+        "size": 51900
       },
       {
         "path": "skills/beschannels-ai-ops/templates/README.md",
-        "sha256": "771E9B056572C901EB169674CC98329FD2E1CC2A2AFEFEA42CCA1BA170514C05",
-        "size": 2580
+        "sha256": "219F022BD3A955C1C1652A034F2A4593484131FFF994ADB2588304DEE3C57CE5",
+        "size": 3109
       },
       {
         "path": "skills/beschannels-ai-ops/templates/activity-spec.csv",
@@ -311,8 +311,8 @@
       },
       {
         "path": "skills/beschannels-ai-ops/templates/migration-reconcile-report.xlsx",
-        "sha256": "CE660AF5A47DDC0BA14E022CE2BC9B4EE172FC3E108E02E94E8B4DC2BCBCF253",
-        "size": 12106
+        "sha256": "0FE95CFD672D60AF61675644AF72AE5F0F318564559B4FF60236CDBAA1828B1F",
+        "size": 12582
       },
       {
         "path": "skills/beschannels-ai-ops/templates/resource-migration-ledger.csv",
@@ -326,8 +326,8 @@
       },
       {
         "path": "skills/beschannels-ai-ops/templates/template-spec.json",
-        "sha256": "0ABFC9E9B1AD05ACAF5876061C0B2D3D6953DB6B08983F233AFBA9336A71DDD5",
-        "size": 21343
+        "sha256": "6D44A21421DA5EC09357482B3B7D32FF8D9DE92C6D08F93D5992B2940F7F451E",
+        "size": 21613
       },
       {
         "path": "skills/beschannels-marketing-automation/SKILL.md",
@@ -372,10 +372,10 @@
     ],
     "platform": "windows-x64",
     "product": "BesChannels AI Ops",
-    "published_at": "2026-12-26T13:22:00.653782Z",
+    "published_at": "2026-12-31T08:42:40.567500Z",
     "schema_version": 1,
-    "version": "0.1.0-candidate.46"
+    "version": "0.1.0-candidate.47"
   },
   "schema_version": 1,
-  "signature": "UpoQvbmBJcDmMN3poNkad4JdQwm+iC+IES2/06yjXMvLWugJNt0JkcgcVUmxG3+kBhim8C7gpKdrwWkfTOQ+DQ=="
+  "signature": "3Hu45Df3fW0sUEnVeXZ4+PauMYKaKIlCUGFAocXU4M9jquV9qligxGIiibalMd0vWP8Xp3LjFyiEDZD93RLzDA=="
 }

@@ -1,0 +1,142 @@
+{
+  "adopted_contracts": {
+    "adopted_ids": [
+      "RUNTIME-COMPANYOWNER-ACCOUNT-EMAIL",
+      "RUNTIME-CSV-CLEAN-NOT-IMPORT",
+      "RUNTIME-ENVIRONMENT-BINDING",
+      "RUNTIME-FORM-MATERIAL-GENERATION",
+      "RUNTIME-LIVE-OPTIONAL",
+      "RUNTIME-PRECONFIRM-RESOLUTION",
+      "RUNTIME-VISITOR-ACCEPTANCE-SEPARATION"
+    ],
+    "forbidden_ids": [
+      "RUNTIME-NO-COLLEAGUE-CLEANUP-LIST",
+      "RUNTIME-VISITOR-MANUAL-CONTINUATION"
+    ],
+    "path": "skills/beschannels-ai-ops/references/adopted-contracts.json",
+    "sha256": "149FFE379898AE653B770409A972B6569BDAF73A2F3B633896647D790A6D1C30",
+    "source_ledger_sha256": "11C0E1C088F432A4D4CE4303E4017AD902703D2A362CFF5799A2D001069A6DAB"
+  },
+  "channel": "pilot",
+  "files": [
+    {
+      "path": "channels/pilot-macos-arm64.json",
+      "sha256": "520F36AC5A21810D2C263750D3A3C4721977995E9DB9EB7C2D9601FFC8E1A865",
+      "size": 15377
+    },
+    {
+      "path": "channels/pilot.json",
+      "sha256": "B740FD1EFDE77C4E38E26B0E713FE81DAFE702E49C73EAB9E4673077B90B4FB5",
+      "size": 15369
+    },
+    {
+      "path": "install.ps1",
+      "sha256": "6D31AA3694A793CBD6C43D5A05A28233B22003A479FF42B8681E8B0B9390157E",
+      "size": 20108
+    },
+    {
+      "path": "install.sh",
+      "sha256": "63423DCAA796B615A82C1DF80F34DF2D3ADF5C2C70F0BC8EA33E7EE0DBEDD685",
+      "size": 9200
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/SHA256SUMS.txt",
+      "sha256": "487208711F44D0A70F6547D47957F98419DDD30C13E0BFBD219F9AC6C6F85A71",
+      "size": 200
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/beschannels-ai-ops-0.1.0-candidate.47-windows-x64.zip",
+      "sha256": "14B34EA63FA7ACF1BB2D67DB6D8DA935EF7795FE7568EC95A5630F256F3BC9F0",
+      "size": 14656631
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/macos-arm64/SHA256SUMS.txt",
+      "sha256": "5303BD21D2F6C98EC255FDABE6F62B47ED5738DCD9EAB94773D2EB87725AED70",
+      "size": 200
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/macos-arm64/beschannels-ai-ops-0.1.0-candidate.47-macos-arm64.zip",
+      "sha256": "F91E1CA793A5B7DFAE3959FA4B99C902CB96DDBAA2A9314F16CCF2DDBC456424",
+      "size": 14330464
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/macos-arm64/manifest.json",
+      "sha256": "D9155BFF6DEBC98FD94571FA7CFD70F5F82CF13FF7491FC67C7DB9838797ECB6",
+      "size": 14457
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/macos-arm64/manifest.sig",
+      "sha256": "0B03E519E622C69B684D0875DB53A38275574C8F372F63046DD93C1C5DE46CFA",
+      "size": 89
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/manifest.json",
+      "sha256": "3B4703010FD25405313BC72DF72553DB3E5D8691F058FD18118559638345013B",
+      "size": 14449
+    },
+    {
+      "path": "releases/0.1.0-candidate.47/manifest.sig",
+      "sha256": "85756C9F328EB3B0B16F731F92A1D4A78C84BCFC50A64792FDC32A181CAE7424",
+      "size": 89
+    }
+  ],
+  "platforms": [
+    {
+      "adopted_contracts": {
+        "adopted_ids": [
+          "RUNTIME-COMPANYOWNER-ACCOUNT-EMAIL",
+          "RUNTIME-CSV-CLEAN-NOT-IMPORT",
+          "RUNTIME-ENVIRONMENT-BINDING",
+          "RUNTIME-FORM-MATERIAL-GENERATION",
+          "RUNTIME-LIVE-OPTIONAL",
+          "RUNTIME-PRECONFIRM-RESOLUTION",
+          "RUNTIME-VISITOR-ACCEPTANCE-SEPARATION"
+        ],
+        "forbidden_ids": [
+          "RUNTIME-NO-COLLEAGUE-CLEANUP-LIST",
+          "RUNTIME-VISITOR-MANUAL-CONTINUATION"
+        ],
+        "path": "skills/beschannels-ai-ops/references/adopted-contracts.json",
+        "sha256": "149FFE379898AE653B770409A972B6569BDAF73A2F3B633896647D790A6D1C30",
+        "source_ledger_sha256": "11C0E1C088F432A4D4CE4303E4017AD902703D2A362CFF5799A2D001069A6DAB"
+      },
+      "archive_file": "releases/0.1.0-candidate.47/beschannels-ai-ops-0.1.0-candidate.47-windows-x64.zip",
+      "channel_file": "channels/pilot.json",
+      "manifest_file": "releases/0.1.0-candidate.47/manifest.json",
+      "platform": "windows-x64"
+    },
+    {
+      "adopted_contracts": {
+        "adopted_ids": [
+          "RUNTIME-COMPANYOWNER-ACCOUNT-EMAIL",
+          "RUNTIME-CSV-CLEAN-NOT-IMPORT",
+          "RUNTIME-ENVIRONMENT-BINDING",
+          "RUNTIME-FORM-MATERIAL-GENERATION",
+          "RUNTIME-LIVE-OPTIONAL",
+          "RUNTIME-PRECONFIRM-RESOLUTION",
+          "RUNTIME-VISITOR-ACCEPTANCE-SEPARATION"
+        ],
+        "forbidden_ids": [
+          "RUNTIME-NO-COLLEAGUE-CLEANUP-LIST",
+          "RUNTIME-VISITOR-MANUAL-CONTINUATION"
+        ],
+        "path": "skills/beschannels-ai-ops/references/adopted-contracts.json",
+        "sha256": "149FFE379898AE653B770409A972B6569BDAF73A2F3B633896647D790A6D1C30",
+        "source_ledger_sha256": "11C0E1C088F432A4D4CE4303E4017AD902703D2A362CFF5799A2D001069A6DAB"
+      },
+      "archive_file": "releases/0.1.0-candidate.47/macos-arm64/beschannels-ai-ops-0.1.0-candidate.47-macos-arm64.zip",
+      "channel_file": "channels/pilot-macos-arm64.json",
+      "manifest_file": "releases/0.1.0-candidate.47/macos-arm64/manifest.json",
+      "platform": "macos-arm64"
+    }
+  ],
+  "product": "BesChannels AI Ops",
+  "required_platforms": [
+    "windows-x64",
+    "macos-arm64"
+  ],
+  "schema_version": 1,
+  "sealed_at": "2026-12-31T08:42:41.904819Z",
+  "source_sha": "ce05aba44cdf557aab067f246d8ca81246d85b48",
+  "version": "0.1.0-candidate.47"
+}
